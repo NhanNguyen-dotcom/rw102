@@ -7,6 +7,8 @@ public class CanBo {
     private GioiTinh gioiTinh;
     private String diaChi;
     private Loai loai;
+    private String username;
+    private String password;
 
     public CanBo(){
 
@@ -19,6 +21,16 @@ public class CanBo {
         this.diaChi = diaChi;
         this.loai = loai;
     }
+
+//    public CanBo(String hoTen, int tuoi, GioiTinh gioiTinh, String diaChi, Loai loai, String username, String password) {
+//        this.hoTen = hoTen;
+//        this.tuoi = tuoi;
+//        this.gioiTinh = gioiTinh;
+//        this.diaChi = diaChi;
+//        this.loai = loai;
+//        this.username = username;
+//        this.password = password;
+//    }
 
     public String getHoTen() {
         return hoTen;
@@ -58,5 +70,21 @@ public class CanBo {
 
     public void setLoai(Loai loai) {
         this.loai = loai;
+    }
+
+    public String getUsername() {
+        return username;
+    }
+
+    public void setUsername(String username) {
+        this.username = username;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
     }
 }
